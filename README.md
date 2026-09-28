@@ -10,7 +10,7 @@ Personal agent skills by [Don Ayers](https://github.com/DonAyers). Installable w
 npx skills add DonAyers/skills
 
 # Or pick specific skills
-npx skills add DonAyers/skills --skill project-continuity
+npx skills add DonAyers/skills --skill document-progress
 
 # List what's available first
 npx skills add DonAyers/skills --list
@@ -22,7 +22,7 @@ Works with Claude Code, OpenCode, Codex, Cursor, Copilot, and [many more](https:
 
 | Skill | What it does |
 |-------|--------------|
-| [`project-continuity`](skills/project-continuity/SKILL.md) | Keeps durable ROADMAP / CURRENT / NEXT / GOTCHAS / NICE docs so a project can be resumed with a single "continue" after a lost session or exhausted tokens. |
+| [`document-progress`](skills/document-progress/SKILL.md) | Keeps durable ROADMAP / CURRENT / NEXT / GOTCHAS / NICE docs so a project can be resumed with a single "continue" after a lost session or exhausted tokens. |
 
 ## Layout
 
@@ -31,7 +31,7 @@ Skills live under `skills/<name>/`, each with a `SKILL.md` carrying `name` and
 
 ```
 skills/
-└── project-continuity/
+└── document-progress/
     ├── SKILL.md
     └── references/
         └── file-templates.md

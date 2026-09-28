@@ -1,9 +1,9 @@
 ---
-name: project-continuity
-description: Maintain durable, resumable project-continuity docs — ROADMAP.md (broad checklists), CURRENT.md (what's in flight), NEXT.md (next chunk), GOTCHAS.md (traps that caused churn), and NICE.md (parked nice-to-haves) — so a project can be picked up again after a lost session or exhausted tokens. Use this skill whenever the user says "continue" or "pick up where we left off", asks to resume/restart a project or hand it off, wants to set up a roadmap or session-handoff docs, wants to track gotchas/churn or a "nice to have" ideas list, or mentions running out of context/tokens mid-task. Trigger it even when the user does not name the specific files, and especially when starting substantial multi-session work — set the docs up before diving in.
+name: document-progress
+description: Maintain durable, resumable progress docs — ROADMAP.md (broad checklists), CURRENT.md (what's in flight), NEXT.md (next chunk), GOTCHAS.md (traps that caused churn), and NICE.md (parked nice-to-haves) — so a project can be picked up again after a lost session or exhausted tokens. Use this skill whenever the user says "continue" or "pick up where we left off", asks to resume/restart a project or hand it off, wants to set up a roadmap or session-handoff docs, wants to track gotchas/churn or a "nice to have" ideas list, or mentions running out of context/tokens mid-task. Trigger it even when the user does not name the specific files, and especially when starting substantial multi-session work — set the docs up before diving in.
 ---
 
-# Project Continuity
+# Document Progress
 
 ## Why this exists
 
