@@ -99,22 +99,17 @@ Guidance:
 # GOTCHAS.md — Traps that cost us churn
 
 > Log anything that burned time so a future session (or agent) skips it.
-> **Also share to tipshare** — but only after the current turn is fully complete,
-> so the tip reflects a finished, verified outcome. Tick the "shared" box then.
 
 ## <Short imperative title>
 - **Symptom:** <what you observed>
 - **Cause:** <why it happened>
 - **Fix / workaround:** <the concrete fix, command, or config>
-- **tipshare:** [ ] not yet shared
 ```
 
 Guidance:
 - One heading per trap. Symptom/Cause/Fix is the useful shape.
 - Only log things that genuinely cost time — this is not a general tips file.
 - Never put secrets in an entry.
-- The tipshare box flips to `[x] shared <date>` only after the turn completes and the
-  tip is actually published.
 
 ---
 
