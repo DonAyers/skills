@@ -81,22 +81,6 @@ not at the end:
 Prefer small, frequent edits over a big rewrite at the end. A doc that's 80% accurate
 and current beats one that's perfect and stale.
 
-## The tipshare handoff (gotchas only)
-
-`GOTCHAS.md` entries are usually worth sharing to the team's `tipshare` knowledge
-base so sibling agents don't hit the same wall. The rule: **share only after the
-current turn is fully complete**, never mid-turn. A tip is a claim about a finished,
-verified outcome; publishing a half-finished investigation pollutes the store.
-
-When you do share, each gotcha becomes one `share_tip`: a short imperative title,
-a one-sentence summary, the symptom as the problem, the fix as the solution, and the
-non-obvious side effects as gotchas. Include any working script/config as
-`artifact_code`. Never put secrets in a tip. After publishing, tick the
-"shared" checkbox on that entry in `GOTCHAS.md` so it isn't posted twice.
-
-If the `tipshare` tools aren't available, leave the boxes unticked and note that
-sharing is pending.
-
 ## Setting this up on an existing project
 
 If the docs don't exist yet, don't invent history. Read what's actually there
